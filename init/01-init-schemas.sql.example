@@ -1,0 +1,17 @@
+-- Liferay schema and role
+CREATE ROLE liferay_user WITH LOGIN PASSWORD '<CHANGE_ME>';
+CREATE SCHEMA IF NOT EXISTS liferay AUTHORIZATION liferay_user;
+ALTER ROLE liferay_user SET search_path TO liferay;
+GRANT ALL PRIVILEGES ON SCHEMA liferay TO liferay_user;
+
+-- Spring Boot schema and role
+CREATE ROLE springboot_user WITH LOGIN PASSWORD '<CHANGE_ME>';
+CREATE SCHEMA IF NOT EXISTS springboot AUTHORIZATION springboot_user;
+ALTER ROLE springboot_user SET search_path TO springboot;
+GRANT ALL PRIVILEGES ON SCHEMA springboot TO springboot_user;
+
+-- Keycloak schema and role
+CREATE ROLE keycloak_user WITH LOGIN PASSWORD '<CHANGE_ME>';
+CREATE SCHEMA IF NOT EXISTS keycloak AUTHORIZATION keycloak_user;
+ALTER ROLE keycloak_user SET search_path TO keycloak;
+GRANT ALL PRIVILEGES ON SCHEMA keycloak TO keycloak_user;
