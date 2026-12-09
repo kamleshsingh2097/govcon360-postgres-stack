@@ -1,0 +1,6 @@
+.env
+*.sql.bak
+*.dump
+*.7z
+*.tar.gz
+*.zip
