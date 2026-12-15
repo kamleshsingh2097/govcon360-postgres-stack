@@ -220,6 +220,4 @@ docker compose exec -T postgres psql -U postgres_admin -d appdb < backup.sql
 | `port is already allocated` | Another Postgres is using 5432. Stop it or change the host port, e.g. `"5433:5432"`. |
 | App sees no tables / wrong schema | Check `currentSchema` in the JDBC URL and the role's `search_path`. |
 
-## License
 
-Add your license information here.
