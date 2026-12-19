@@ -2,4 +2,3 @@
 pgdata/
 *.sql.bak
 *.dump
-init/01-init-schemas.sql
